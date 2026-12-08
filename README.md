@@ -7,7 +7,7 @@ Landing page comercial de alta conversão para o **CFC Golden Pro** (Itajaí, SC
 - `index.html` — Metatags de SEO, Open Graph, tipografia (`Montserrat` + `Inter`) e dados estruturados `DrivingSchool` (JSON-LD).
 - `src/config/siteConfig.ts` — Configuração central de telefone, WhatsApp (`wa.me/554732281310`), Instagram (`@cfcgoldenpro`), localização Google e dados institucionais.
 - `src/data/landingContent.ts` — Copy estratégica das seções, cards de categorias (Primeira Habilitação, Categoria A, Categoria B, Mudança para Categoria D e A+B), diferenciais, etapas do processo e perguntas frequentes (FAQ).
-- `src/components/` — Componentes modulares (`Navbar`, `HeroSection`, `LicenseOptionsSection`, `DifferentialsSection`, `ProcessSection`, `FaqSection`, `ConversionSection`, `Footer`, `PrivacyPolicyModal`, `FloatingWhatsApp`).
+- `src/components/` — Componentes modulares (`Navbar`, `HeroSection`, `LicenseOptionsSection`, `DifferentialsSection`, `GiftCnhSection`, `ProcessSection`, `FaqSection`, `ConversionSection`, `Footer`, `PrivacyPolicyModal`, `FloatingWhatsApp`).
 
 ## Dados Provisórios Restantes
 

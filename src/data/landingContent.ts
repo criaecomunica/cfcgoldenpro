@@ -117,6 +117,21 @@ export const licenseSection = {
   } satisfies LicenseOption,
 };
 
+export const giftCnhSection = {
+  eyebrow: "Presente com propósito",
+  title: "Quer presentear alguém com a CNH?",
+  description:
+    "Ajude quem você ama a conquistar mais independência e segurança no dia a dia. Converse com nossa equipe para conhecer as opções de matrícula e organizar o início do processo.",
+  highlights: [
+    "Ideal para filhos, cônjuges ou familiares",
+    "Atendimento próximo para organizar cada etapa",
+    "Orientação sobre documentos e condições vigentes",
+  ],
+  ctaLabel: "QUERO PRESENTEAR ALGUÉM",
+  whatsappMessage:
+    "Olá, equipe CFC Golden Pro! Gostaria de saber como funciona para presentear alguém com a CNH em Itajaí.",
+};
+
 export const differentialsSection = {
   eyebrow: "Padrão Golden Pro",
   title: "Mais do que conquistar uma CNH. Uma formação que acompanha você.",
@@ -264,6 +279,7 @@ export const whatsappQuickTopics = [
   "Categoria B (Carro)",
   "Mudança para Categoria D",
   "Categorias A + B",
+  "Presentear alguém com a CNH",
   "Inclusão de categoria",
 ] as const;
 

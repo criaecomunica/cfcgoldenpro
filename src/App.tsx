@@ -4,6 +4,7 @@ import { Navbar } from "./components/Navbar";
 import { HeroSection } from "./components/HeroSection";
 import { LicenseOptionsSection } from "./components/LicenseOptionsSection";
 import { DifferentialsSection } from "./components/DifferentialsSection";
+import { GiftCnhSection } from "./components/GiftCnhSection";
 import { ProcessSection } from "./components/ProcessSection";
 import { FaqSection } from "./components/FaqSection";
 import { ConversionSection } from "./components/ConversionSection";
@@ -22,6 +23,7 @@ export function App() {
         <HeroSection />
         <LicenseOptionsSection />
         <DifferentialsSection />
+        <GiftCnhSection />
         <ProcessSection />
         <FaqSection />
         <ConversionSection />
