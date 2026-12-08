@@ -16,9 +16,6 @@ export function HeroSection({
   const [imageError, setImageError] = useState(false);
 
   const primaryHref = buildWhatsAppUrl(heroContent.primaryCta.whatsappMessage);
-  const secondaryHref = buildWhatsAppUrl(
-    heroContent.secondaryCta.whatsappMessage,
-  );
 
   return (
     <section
@@ -69,26 +66,17 @@ export function HeroSection({
               {heroContent.subheadline}
             </p>
 
-            {/* Primary & Secondary CTAs */}
-            <div className="mt-6 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:items-center sm:gap-3.5">
+            {/* Primary CTA */}
+            <div className="mt-6 flex sm:mt-9">
               <a
                 href={primaryHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-[#E87A24] px-6 py-3.5 text-center text-xs font-bold tracking-[0.1em] text-[#111111] uppercase shadow-lg shadow-[#E87A24]/20 transition-all hover:bg-[#F59B4E] hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:min-h-[54px] sm:px-7 sm:py-4 sm:text-sm sm:tracking-[0.12em]"
+                className="group inline-flex min-h-[52px] w-full items-center justify-center gap-2.5 rounded-xl bg-[#E87A24] px-6 py-3.5 text-center text-xs font-bold tracking-[0.1em] text-[#111111] uppercase shadow-lg shadow-[#E87A24]/20 transition-all hover:bg-[#F59B4E] hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:min-h-[54px] sm:w-auto sm:px-8 sm:py-4 sm:text-sm sm:tracking-[0.12em] whitespace-nowrap"
               >
                 <WhatsAppIcon className="h-4 w-4 shrink-0" />
                 <span>{heroContent.primaryCta.label}</span>
                 <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-
-              <a
-                href={secondaryHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[50px] items-center justify-center gap-2.5 rounded-xl border border-white/25 bg-white/5 px-6 py-3.5 text-center text-xs font-semibold tracking-[0.1em] text-white uppercase backdrop-blur-sm transition-all hover:border-[#E87A24] hover:bg-white/10 hover:text-[#F59B4E] active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E87A24] sm:min-h-[54px] sm:py-4 sm:text-sm sm:tracking-[0.12em]"
-              >
-                <span>{heroContent.secondaryCta.label}</span>
               </a>
             </div>
 
