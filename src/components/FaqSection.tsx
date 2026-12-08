@@ -12,19 +12,19 @@ export function FaqSection() {
   return (
     <section
       id="faq"
-      className="bg-[#F4F4F4] py-20 sm:py-24 lg:py-28 border-t border-black/5"
+      className="bg-[#F4F4F4] py-14 sm:py-20 lg:py-28 border-t border-black/5"
     >
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="reveal-item text-center">
           <span className="inline-block text-xs font-bold tracking-[0.2em] text-[#B8510B] uppercase">
             {faqSection.eyebrow}
           </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-[#111111] sm:text-4xl">
+          <h2 className="mt-2.5 font-display text-2xl font-extrabold tracking-tight text-[#111111] sm:mt-3 sm:text-4xl">
             {faqSection.title}
           </h2>
         </div>
 
-        <div className="mt-12 space-y-3.5">
+        <div className="mt-8 space-y-3 sm:mt-12 sm:space-y-3.5">
           {faqSection.items.map((item, idx) => {
             const isOpen = openId === item.id;
             const panelId = `${item.id}-panel`;
@@ -50,9 +50,9 @@ export function FaqSection() {
                       aria-expanded={isOpen}
                       aria-controls={panelId}
                       onClick={() => handleToggle(item.id)}
-                      className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#E87A24] sm:px-7"
+                      className="flex w-full items-center justify-between gap-3 px-4 py-4 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#E87A24] sm:gap-4 sm:px-7 sm:py-5"
                     >
-                      <span className="font-display text-base font-bold text-[#111111] sm:text-lg">
+                      <span className="font-display text-[15px] font-bold leading-snug text-[#111111] sm:text-lg">
                         {item.question}
                       </span>
                       <span
@@ -72,9 +72,9 @@ export function FaqSection() {
                     role="region"
                     aria-labelledby={buttonId}
                     hidden={!isOpen}
-                    className="px-6 pb-6 sm:px-7"
+                    className="px-4 pb-5 sm:px-7 sm:pb-6"
                   >
-                    <p className="border-t border-black/10 pt-4 text-sm leading-relaxed text-[#292929]/85 sm:text-base">
+                    <p className="border-t border-black/10 pt-3.5 text-sm leading-relaxed text-[#292929]/85 sm:pt-4 sm:text-base">
                       {item.answer}
                     </p>
                   </div>

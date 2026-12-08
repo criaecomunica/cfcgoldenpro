@@ -16,7 +16,9 @@
     font-family: var(--font-sans);
     color: #111111;
     background-color: #ffffff;
-    scroll-padding-top: 84px;
+    scroll-padding-top: 76px;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
   }
 
   h1,

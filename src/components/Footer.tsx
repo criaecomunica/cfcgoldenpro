@@ -99,22 +99,22 @@ export function Footer({ onOpenPrivacyPolicy }: FooterProps) {
             <h3 className="font-display text-xs font-bold tracking-[0.2em] text-[#E87A24] uppercase">
               Navegação
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-white/75">
+            <ul className="mt-4 space-y-1.5 text-sm text-white/75">
               {navigationLinks.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="transition-colors hover:text-[#E87A24]"
+                    className="inline-flex min-h-[36px] items-center transition-colors hover:text-[#E87A24]"
                   >
                     {link.label}
                   </a>
                 </li>
               ))}
-              <li className="pt-2">
+              <li className="pt-1">
                 <button
                   type="button"
                   onClick={onOpenPrivacyPolicy}
-                  className="text-left text-white/75 underline decoration-[#E87A24]/60 underline-offset-4 transition-colors hover:text-[#E87A24]"
+                  className="inline-flex min-h-[36px] items-center text-left text-white/75 underline decoration-[#E87A24]/60 underline-offset-4 transition-colors hover:text-[#E87A24]"
                 >
                   Política de Privacidade
                 </button>
