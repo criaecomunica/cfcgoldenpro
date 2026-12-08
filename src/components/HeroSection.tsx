@@ -115,27 +115,10 @@ export function HeroSection({
           </div>
 
           {/* Right Column: Visual framing space on desktop so automotive photo breathes */}
-          <div className="hidden lg:col-span-5 lg:flex lg:justify-end xl:col-span-6">
-            <div className="rounded-2xl border border-white/15 bg-[#111111]/70 p-5 backdrop-blur-md max-w-xs">
-              <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-3">
-                <span className="text-[11px] font-semibold tracking-[0.18em] text-[#E87A24] uppercase">
-                  Atendimento Itajaí
-                </span>
-                <span className="h-2 w-2 rounded-full bg-[#E87A24]" />
-              </div>
-              <p className="mt-3 text-sm leading-relaxed text-white/85">
-                Tire dúvidas sobre primeira habilitação, categorias A, B, C,
-                mudança para D ou inclusão diretamente pelo WhatsApp.
-              </p>
-              <a
-                href="#contato"
-                className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[#E87A24] uppercase transition-colors hover:text-[#F59B4E]"
-              >
-                Solicitar informações
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
-            </div>
-          </div>
+          <div
+            aria-hidden="true"
+            className="hidden lg:col-span-5 lg:block xl:col-span-6"
+          />
         </div>
       </div>
     </section>
