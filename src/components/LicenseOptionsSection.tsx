@@ -1,4 +1,4 @@
-import { ArrowUpRight, Bike, Bus, CarFront, Layers, Sparkles, Truck } from "lucide-react";
+import { ArrowUpRight, Bike, Bus, CarFront, Layers, Sparkles } from "lucide-react";
 import { licenseSection, type LicenseOption } from "../data/landingContent";
 import { buildWhatsAppUrl } from "../config/siteConfig";
 import { WhatsAppIcon } from "./WhatsAppIcon";
@@ -7,8 +7,6 @@ const cardIcons: Record<string, typeof CarFront> = {
   "primeira-habilitacao": Sparkles,
   "categoria-a": Bike,
   "categoria-b": CarFront,
-  "categoria-c": Truck,
-  "categoria-d": Bus,
 };
 
 function LicenseCard({ card, index }: { card: LicenseOption; index: number }) {
@@ -82,6 +80,7 @@ function LicenseCard({ card, index }: { card: LicenseOption; index: number }) {
 }
 
 export function LicenseOptionsSection() {
+  const categoryD = licenseSection.categoryDOption;
   const combo = licenseSection.comboOption;
 
   return (
@@ -110,11 +109,39 @@ export function LicenseOptionsSection() {
           ))}
         </div>
 
-        {/* 2 Professional / Category Upgrade Cards (Categoria C & Mudança para Categoria D) */}
-        <div className="mt-4 grid gap-4 sm:mt-6 sm:gap-6 md:grid-cols-2">
-          {licenseSection.professionalCards.map((card, idx) => (
-            <LicenseCard key={card.id} card={card} index={idx} />
-          ))}
+        {/* Mudança para Categoria D */}
+        <div className="reveal-item mt-4 rounded-2xl border border-black/10 bg-[#F4F4F4]/65 p-5 text-[#111111] transition-all duration-300 hover:border-[#E87A24]/60 hover:bg-white hover:shadow-xl hover:shadow-black/5 sm:mt-6 sm:p-8 lg:p-9">
+          <div className="flex flex-col justify-between gap-5 sm:gap-6 lg:flex-row lg:items-center">
+            <div className="flex items-start gap-3.5 sm:items-center sm:gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-black/10 bg-white text-[#111111] sm:h-12 sm:w-12">
+                <Bus className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <div>
+                <span className="text-[11px] font-bold tracking-[0.18em] text-[#B8510B] uppercase">
+                  {categoryD.tag}
+                </span>
+                <h3 className="mt-1 font-display text-lg font-bold text-[#111111] sm:text-2xl">
+                  {categoryD.title}
+                </h3>
+                <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-[#292929]/80 sm:mt-2 sm:text-base">
+                  {categoryD.description}
+                </p>
+              </div>
+            </div>
+
+            <div className="shrink-0">
+              <a
+                href={buildWhatsAppUrl(categoryD.whatsappMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-xl bg-[#111111] px-6 py-3.5 text-xs font-bold tracking-[0.1em] text-white uppercase transition-all hover:bg-[#E87A24] hover:text-[#111111] hover:-translate-y-0.5 active:scale-[0.98] sm:px-7 sm:tracking-[0.12em] lg:w-auto"
+              >
+                <WhatsAppIcon className="h-4 w-4 shrink-0" />
+                <span>{categoryD.ctaLabel}</span>
+                <ArrowUpRight className="h-4 w-4 shrink-0" />
+              </a>
+            </div>
+          </div>
         </div>
 
         {/* Highlighted Combo Option: Categorias A + B */}

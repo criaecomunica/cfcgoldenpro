@@ -95,28 +95,16 @@ export const licenseSection = {
         "Olá, CFC Golden Pro! Tenho interesse na habilitação Categoria B (carro) e gostaria de mais informações.",
     },
   ] satisfies LicenseOption[],
-  professionalCards: [
-    {
-      id: "categoria-c",
-      tag: "Carga e transporte",
-      title: "CATEGORIA C",
-      description:
-        "Quer ampliar suas oportunidades com habilitação para caminhões e veículos de carga? Conheça os requisitos e etapas de formação.",
-      ctaLabel: "QUERO CNH DE CAMINHÃO",
-      whatsappMessage:
-        "Olá, CFC Golden Pro! Tenho interesse na habilitação Categoria C (caminhão) e gostaria de informações sobre requisitos e matrícula.",
-    },
-    {
-      id: "categoria-d",
-      tag: "Transporte de passageiros",
-      title: "MUDANÇA PARA CATEGORIA D",
-      description:
-        "Quer dirigir veículos de transporte de passageiros, como vans e ônibus? Consulte os requisitos e etapas para mudar para a categoria D.",
-      ctaLabel: "QUERO MUDAR PARA CATEGORIA D",
-      whatsappMessage:
-        "Olá, CFC Golden Pro! Tenho interesse na mudança para a Categoria D (transporte de passageiros) e gostaria de informações sobre requisitos e matrícula.",
-    },
-  ] satisfies LicenseOption[],
+  categoryDOption: {
+    id: "categoria-d",
+    tag: "Transporte de passageiros",
+    title: "MUDANÇA PARA CATEGORIA D",
+    description:
+      "Quer dirigir veículos de transporte de passageiros, como vans e ônibus? Consulte os requisitos e etapas para mudar para a categoria D.",
+    ctaLabel: "QUERO MUDAR PARA CATEGORIA D",
+    whatsappMessage:
+      "Olá, CFC Golden Pro! Tenho interesse na mudança para a Categoria D (transporte de passageiros) e gostaria de informações sobre requisitos e matrícula.",
+  } satisfies LicenseOption,
   comboOption: {
     id: "categorias-ab",
     tag: "Formação completa",
@@ -235,24 +223,18 @@ export const faqSection = {
     },
     {
       id: "faq-5",
-      question: "Já tenho categoria B. Posso mudar para Categoria C (caminhão)?",
-      answer:
-        "Sim. Candidatos habilitados na categoria B podem solicitar a mudança para a categoria C, observando os requisitos e o tempo de habilitação exigidos pela legislação vigente.",
-    },
-    {
-      id: "faq-6",
       question: "Como funciona a mudança para a Categoria D?",
       answer:
         "A mudança para a categoria D (transporte de passageiros) depende da categoria atual da sua CNH, do tempo mínimo de habilitação e dos demais requisitos legais vigentes. Fale com nossa equipe pelo WhatsApp para consultar o seu caso.",
     },
     {
-      id: "faq-7",
+      id: "faq-6",
       question: "Como faço para começar?",
       answer:
         "Entre em contato com a Golden Pro pelo WhatsApp e receba orientação sobre como iniciar sua habilitação.",
     },
     {
-      id: "faq-8",
+      id: "faq-7",
       question: "Como posso consultar os valores?",
       answer:
         "Nossa equipe pode apresentar as condições de contratação e explicar o que está incluído no processo.",
@@ -280,7 +262,6 @@ export const whatsappQuickTopics = [
   "Primeira habilitação",
   "Categoria A (Moto)",
   "Categoria B (Carro)",
-  "Categoria C (Caminhão)",
   "Mudança para Categoria D",
   "Categorias A + B",
   "Inclusão de categoria",
