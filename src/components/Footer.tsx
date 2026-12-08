@@ -130,7 +130,6 @@ export function Footer({ onOpenPrivacyPolicy }: FooterProps) {
             {siteConfig.brandName} — {siteConfig.city}, {siteConfig.stateAbbr}.
             Todos os direitos reservados.
           </p>
-          <p>CNPJ: {siteConfig.contact.cnpjDisplay}</p>
         </div>
       </div>
     </footer>

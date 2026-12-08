@@ -20,7 +20,6 @@ export const siteConfig = {
     instagramUrl: "https://www.instagram.com/cfcgoldenpro/",
     businessHours: "Seg a Sex: 08:00–19:00 | Sáb: 09:00–12:00",
     emailDisplay: "[INSERIR E-MAIL OFICIAL]",
-    cnpjDisplay: "[INSERIR CNPJ OFICIAL]",
   },
 };
 
